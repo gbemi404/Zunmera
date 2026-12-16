@@ -1,6 +1,6 @@
 """Fail-closed configuration checks for WhatsApp Cloud API webhooks.
 
-This module validates deployment metadata only. It never contacts Meta,
+This module validates deployment metadata only.  It never contacts Meta,
 opens a database connection, or logs configuration values.
 """
 
