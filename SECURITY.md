@@ -5,7 +5,7 @@ Scope: public showcase plus a narrow, read-only review of selected private-branc
 
 ## Public repository scope
 
-This repository is a product showcase with a small, isolated WhatsApp configuration-validation example. It does not contain the complete private application, deployment credentials, production database, or customer records.
+This repository is a product showcase with a small, isolated WhatsApp configuration-validation example. This release review covers the exact new example files and changes on this branch. Existing public assets, including the earlier contractor case-study PDF, were not re-audited as part of this source-sample review.
 
 The complete application source remains in a private development repository.
 
