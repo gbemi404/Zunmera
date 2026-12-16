@@ -4,7 +4,7 @@
 
 Zunmera is an AI-assisted sales and business-operations platform in development. It is being built to help businesses organise customer enquiries, keep customer context connected to operational workflows, and move routine sales work forward with appropriate human oversight.
 
-This repository is the **public product showcase** for Zunmera. The application source code remains in a private development repository while release and security checks are completed.
+This repository is the **public product showcase** for Zunmera. The complete application source code remains in a private development repository. This repository may include small, isolated code examples that have been reviewed separately; they are not the full application.
 
 ## The problem
 
@@ -50,6 +50,10 @@ Feature availability varies by environment. Some integrations and autonomous act
 
 See [Architecture](ARCHITECTURE.md) for the system overview and [Security & release status](SECURITY.md) for current boundaries.
 
+## Reviewed code example
+
+A small [WhatsApp configuration validation example](examples/whatsapp-configuration/) demonstrates fail-closed configuration checks and synthetic unit tests. It does not activate WhatsApp or send messages. The complete application source remains private.
+
 ## Current stage
 
 **Pre-commercial product development.**
@@ -60,7 +64,7 @@ External channel activation, provider configuration, production readiness and su
 
 ## Demonstration
 
-A product walkthrough and editable presentation can be shared directly with interested partners. The public repository currently contains product documentation, not the private application source.
+A product walkthrough and editable presentation can be shared directly with interested partners. This repository contains product documentation and selected, separately reviewed examples, not the complete private application.
 
 ## Earlier prototype
 
